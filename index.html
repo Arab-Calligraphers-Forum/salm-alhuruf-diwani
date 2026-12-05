@@ -1,48 +1,109 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#183b66"><meta name="description" content="تطبيق تفاعلي مجاني للتدرب على كراسة سلم الحروف في الخط الديواني – منتدى الخطاطين العرب">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#183b66">
+<meta name="description" content="تطبيق تفاعلي مجاني للتدرب على كراسة سلم الحروف في الخط الديواني – منتدى الخطاطين العرب">
 <title>سُلَّم الحروف | الخط الديواني</title>
 <style>
-:root{--navy:#173b66;--blue:#24558a;--gold:#c69b4b;--paper:#f6f4ef;--ink:#263445;--muted:#718096}*{box-sizing:border-box}body{margin:0;background:#eef1f5;color:var(--ink);font-family:Tahoma,Arial,sans-serif}.top{background:linear-gradient(115deg,#102b4b,#24558a);color:white;padding:18px 20px 16px;box-shadow:0 4px 18px #102b4b25}.brand{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand h1{font-size:clamp(20px,3vw,28px);margin:0 0 6px}.brand p{margin:0;color:#d9e4f0;font-size:13px}.seal{border:1px solid #ffffff55;border-radius:14px;padding:9px 13px;color:#f4d99d;font-size:12px;white-space:nowrap}.wrap{max-width:1100px;margin:20px auto;padding:0 14px}.toolbar{background:white;border:1px solid #e0e5ec;border-radius:16px;padding:12px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;box-shadow:0 5px 20px #183b660b}.group{display:flex;align-items:center;gap:7px}.toolbar button,.toolbar select{font:inherit;border:1px solid #d8e0e9;background:#fff;color:#24415f;border-radius:10px;padding:9px 12px;cursor:pointer}.toolbar button.primary{background:var(--navy);color:white;border-color:var(--navy)}.toolbar button.active{background:#e8eff7;border-color:#8aa6c5}.toolbar button:disabled{opacity:.4;cursor:not-allowed}.toolbar label{font-size:12px;color:#536579}.toolbar input[type=color]{width:34px;height:34px;padding:2px;border:1px solid #d8e0e9;border-radius:9px;background:white}.toolbar input[type=range]{width:95px;accent-color:var(--blue)}.spacer{flex:1}.pageinfo{font-weight:bold;color:#24415f;font-size:13px;min-width:90px;text-align:center}.stage{margin:16px auto 0;display:flex;justify-content:center;align-items:flex-start;overflow:auto;padding:4px 0 20px}.sheet{position:relative;width:min( min( calc(100vw - 36px), 760px), 760px);aspect-ratio:594.136/842;background:white;box-shadow:0 10px 35px #152d481f;border-radius:3px;overflow:hidden;touch-action:none;user-select:none}.sheet img{display:block;width:100%;height:100%;object-fit:fill;pointer-events:none}.sheet canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.hint{text-align:center;color:#758397;font-size:12px;margin:0 0 20px}.footer{text-align:center;color:#718096;font-size:12px;padding:12px 8px 26px}.footer strong{color:#345577}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#173b66;color:white;padding:10px 16px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}.mobiletools{display:none}@media(max-width:600px){.brand{align-items:flex-start}.seal{font-size:10px;padding:7px}.toolbar{gap:7px;padding:9px}.toolbar button{padding:8px 9px;font-size:12px}.toolbar label{font-size:11px}.toolbar input[type=range]{width:68px}.pageinfo{min-width:70px}.wrap{margin-top:12px}.sheet{width:calc(100vw - 24px)}}
-</style></head>
+:root{--navy:#173b66;--blue:#24558a;--gold:#c69b4b;--paper:#f6f4ef;--ink:#263445;--muted:#718096}
+*{box-sizing:border-box}
+body{margin:0;background:#eef1f5;color:var(--ink);font-family:Tahoma,Arial,sans-serif}
+.top{background:linear-gradient(115deg,#102b4b,#24558a);color:white;padding:18px 20px 16px;box-shadow:0 4px 18px #102b4b25}
+.brand{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand h1{font-size:clamp(20px,3vw,28px);margin:0 0 6px}
+.brand p{margin:0;color:#d9e4f0;font-size:13px}
+.seal{border:1px solid #ffffff55;border-radius:14px;padding:9px 13px;color:#f4d99d;font-size:12px;white-space:nowrap}
+.wrap{max-width:1100px;margin:20px auto;padding:0 14px}
+.toolbar{background:white;border:1px solid #e0e5ec;border-radius:16px;padding:12px;display:flex;align-items:center;gap:9px;flex-wrap:wrap;box-shadow:0 5px 20px #183b660b}
+.group{display:flex;align-items:center;gap:7px}
+.toolbar button,.toolbar select{font:inherit;border:1px solid #d8e0e9;background:#fff;color:#24415f;border-radius:10px;padding:9px 12px;cursor:pointer}
+.toolbar button.primary{background:var(--navy);color:white;border-color:var(--navy)}
+.toolbar button:disabled{opacity:.4;cursor:not-allowed}
+.toolbar label{font-size:12px;color:#536579}
+.toolbar input[type=color]{width:34px;height:34px;padding:2px;border:1px solid #d8e0e9;border-radius:9px;background:white}
+.toolbar input[type=range]{width:95px;accent-color:var(--blue)}
+.spacer{flex:1}
+.pageinfo{font-weight:bold;color:#24415f;font-size:13px;min-width:90px;text-align:center}
+.stage{margin:16px auto 0;display:flex;justify-content:center;align-items:flex-start;overflow:auto;padding:4px 0 20px}
+.sheet{position:relative;width:min(calc(100vw - 36px),760px);aspect-ratio:594.136/842;background:white;box-shadow:0 10px 35px #152d481f;border-radius:3px;overflow:hidden;touch-action:none;user-select:none}
+.sheet img{display:block;width:100%;height:100%;object-fit:fill;pointer-events:none}
+.sheet canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.hint{text-align:center;color:#758397;font-size:12px;margin:0 0 20px}
+.footer{text-align:center;color:#718096;font-size:12px;padding:12px 8px 26px}
+.footer strong{color:#345577}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#173b66;color:white;padding:10px 16px;border-radius:12px;font-size:13px;opacity:0;pointer-events:none;transition:.2s}
+.toast.show{opacity:1}
+@media(max-width:600px){.brand{align-items:flex-start}.seal{font-size:10px;padding:7px}.toolbar{gap:7px;padding:9px}.toolbar button{padding:8px 9px;font-size:12px}.toolbar label{font-size:11px}.toolbar input[type=range]{width:68px}.pageinfo{min-width:70px}.wrap{margin-top:12px}.sheet{width:calc(100vw - 24px)}}
+</style>
+</head>
 <body>
 <header class="top"><div class="brand"><div><h1>سُلَّم الحروف</h1><p>كراسة تدريبية تفاعلية في الخط الديواني</p></div><div class="seal">منتدى الخطاطين العرب</div></div></header>
 <main class="wrap">
 <section class="toolbar" aria-label="أدوات التدريب">
- <div class="group"><button id="prev" title="الصفحة السابقة">السابق</button><span class="pageinfo" id="pageInfo">صفحة 1 من 19</span><button id="next" class="primary" title="الصفحة التالية">التالي</button></div>
- <span class="spacer"></span>
- <div class="group"><label for="tool">الأداة</label><select id="tool"><option value="pen">قلم</option><option value="eraser">ممحاة</option></select></div>
- <div class="group"><label for="color">اللون</label><input id="color" type="color" value="#24558a"></div>
- <div class="group"><label for="size">السُّمك</label><input id="size" type="range" min="1" max="18" value="4"><span id="sizeVal">4</span></div>
- <div class="group"><button id="undo">تراجع</button><button id="redo">إعادة</button><button id="clear">مسح الصفحة</button></div>
- <div class="group"><button id="save" class="primary">حفظ التدريب</button><button id="fullscreen">ملء الشاشة</button></div>
+<div class="group"><button id="prev" title="الصفحة السابقة">السابق</button><span class="pageinfo" id="pageInfo">صفحة 1 من 19</span><button id="next" class="primary" title="الصفحة التالية">التالي</button></div>
+<span class="spacer"></span>
+<div class="group"><label for="tool">الأداة</label><select id="tool"><option value="pen">قلم</option><option value="eraser">ممحاة</option></select></div>
+<div class="group"><label for="color">اللون</label><input id="color" type="color" value="#24558a"></div>
+<div class="group"><label for="size">السُّمك</label><input id="size" type="range" min="1" max="18" value="4"><span id="sizeVal">4</span></div>
+<div class="group"><button id="undo">تراجع</button><button id="redo">إعادة</button><button id="clear">مسح الصفحة</button></div>
+<div class="group"><button id="save" class="primary">حفظ التدريب</button><button id="fullscreen">ملء الشاشة</button></div>
 </section>
-<div class="stage"><div class="sheet" id="sheet"><img id="pageImage" src="pages/page-01.jpg" alt="صفحة الكراسة الأصلية"><canvas id="ink"></canvas></div></div>
+<div class="stage"><div class="sheet" id="sheet"><img id="pageImage" src="page-01.jpg" alt="صفحة الكراسة الأصلية"><canvas id="ink"></canvas></div></div>
 <p class="hint">اكتب فوق نموذج الكراسة بالقلم الإلكتروني أو بإصبعك. استخدم «حفظ التدريب» لتنزيل نسخة من الصفحة مع كتابتك.</p>
 </main>
 <footer class="footer">إعداد الكراسة: <strong>الأستاذ أحمد علي الأحمدي</strong> · إشراف: <strong>منتدى الخطاطين العرب</strong><br>نسخة تدريبية مجانية — تُحفظ الكتابات على جهاز المستخدم ولا تُرسل إلى خادم.</footer>
-<div class="toast" id="toast"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 (()=>{
- const total=19, img=document.getElementById('pageImage'),canvas=document.getElementById('ink'),ctx=canvas.getContext('2d',{willReadFrequently:false}),sheet=document.getElementById('sheet');
- let page=1, drawing=false, last=null, tool='pen', color='#24558a', size=4, undoStack=[],redoStack=[],current=[];
- const $=id=>document.getElementById(id); const toast=t=>{const el=$('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)};
- function fit(){const r=sheet.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);const old=canvas.width?canvas.toDataURL():null;canvas.width=Math.round(r.width*d);canvas.height=Math.round(r.height*d);ctx.setTransform(d,0,0,d,0,0);ctx.lineCap='round';ctx.lineJoin='round';if(old){const im=new Image();im.onload=()=>ctx.drawImage(im,0,0,r.width,r.height);im.src=old}}
- function snapshot(){undoStack.push(canvas.toDataURL());if(undoStack.length>30)undoStack.shift();redoStack=[]}
- function restore(data){const im=new Image();im.onload=()=>{ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(im,0,0,canvas.clientWidth,canvas.clientHeight)};im.src=data}
- function load(n){page=Math.max(1,Math.min(total,n));img.src=`pages/page-${String(page).padStart(2,'0')}.jpg`;img.alt=`صفحة ${page} من الكراسة الأصلية`;ctx.clearRect(0,0,canvas.width,canvas.height);undoStack=[];redoStack=[];$('pageInfo').textContent=`صفحة ${page} من ${total}`;$('prev').disabled=page===1;$('next').disabled=page===total;}
- function point(e){const r=canvas.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
- canvas.addEventListener('pointerdown',e=>{e.preventDefault();canvas.setPointerCapture(e.pointerId);snapshot();drawing=true;last=point(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.strokeStyle=tool==='eraser'?'rgba(0,0,0,1)':color;ctx.lineWidth=tool==='eraser'?size*4:size;ctx.globalCompositeOperation=tool==='eraser'?'destination-out':'source-over';ctx.lineTo(last.x+.01,last.y+.01);ctx.stroke()});
- canvas.addEventListener('pointermove',e=>{if(!drawing)return;e.preventDefault();const p=point(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(p.x,p.y);ctx.stroke();last=p});
- const stop=e=>{if(!drawing)return;drawing=false;last=null;ctx.globalCompositeOperation='source-over'};canvas.addEventListener('pointerup',stop);canvas.addEventListener('pointercancel',stop);canvas.addEventListener('lostpointercapture',stop);
- $('prev').onclick=()=>load(page-1);$('next').onclick=()=>load(page+1);$('tool').onchange=e=>tool=e.target.value;$('color').oninput=e=>color=e.target.value;$('size').oninput=e=>{size=+e.target.value;$('sizeVal').textContent=size};
- $('undo').onclick=()=>{if(!undoStack.length)return;redoStack.push(canvas.toDataURL());restore(undoStack.pop())};$('redo').onclick=()=>{if(!redoStack.length)return;undoStack.push(canvas.toDataURL());restore(redoStack.pop())};$('clear').onclick=()=>{snapshot();ctx.clearRect(0,0,canvas.width,canvas.height);toast('تم مسح الكتابة من الصفحة')};
- $('save').onclick=()=>{const out=document.createElement('canvas'),scale=2;out.width=img.naturalWidth*scale;out.height=img.naturalHeight*scale;const c=out.getContext('2d');c.drawImage(img,0,0,out.width,out.height);c.drawImage(canvas,0,0,canvas.width,canvas.height,0,0,out.width,out.height);const a=document.createElement('a');a.download=`سلم-الحروف-صفحة-${page}-تدريبي.png`;a.href=out.toDataURL('image/png');a.click();toast('تم تجهيز صورة التدريب للحفظ')};
- $('fullscreen').onclick=()=>{if(!document.fullscreenElement)sheet.requestFullscreen?.();else document.exitFullscreen?.()};
- window.addEventListener('resize',()=>{const data=canvas.toDataURL();fit();restore(data)});img.onload=()=>{fit()};
- if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
- load(1);if(img.complete)fit();
+  'use strict';
+  const total=19, img=document.getElementById('pageImage'), canvas=document.getElementById('ink'), ctx=canvas.getContext('2d'), sheet=document.getElementById('sheet');
+  let page=1, drawing=false, last=null, tool='pen', color='#24558a', size=4, undoStack=[], redoStack=[];
+  const $=id=>document.getElementById(id);
+  const toast=t=>{const el=$('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1900)};
+  function fit(){
+    const r=sheet.getBoundingClientRect(), d=Math.min(window.devicePixelRatio||1,2);
+    const old=canvas.width?canvas.toDataURL():null;
+    canvas.width=Math.max(1,Math.round(r.width*d)); canvas.height=Math.max(1,Math.round(r.height*d));
+    ctx.setTransform(d,0,0,d,0,0); ctx.lineCap='round'; ctx.lineJoin='round';
+    if(old){const im=new Image();im.onload=()=>ctx.drawImage(im,0,0,r.width,r.height);im.src=old}
+  }
+  function snapshot(){undoStack.push(canvas.toDataURL());if(undoStack.length>30)undoStack.shift();redoStack=[]}
+  function restore(data){const im=new Image();im.onload=()=>{ctx.clearRect(0,0,canvas.width,canvas.height);ctx.drawImage(im,0,0,canvas.clientWidth,canvas.clientHeight)};im.src=data}
+  function load(n){
+    page=Math.max(1,Math.min(total,n));
+    img.src=`page-${String(page).padStart(2,'0')}.jpg`;
+    img.alt=`صفحة ${page} من الكراسة الأصلية`;
+    ctx.clearRect(0,0,canvas.width,canvas.height);undoStack=[];redoStack=[];
+    $('pageInfo').textContent=`صفحة ${page} من ${total}`;
+    $('prev').disabled=page===1;$('next').disabled=page===total;
+  }
+  img.addEventListener('error',()=>toast(`تعذّر تحميل صورة الصفحة ${page}. تحقق من وجود page-${String(page).padStart(2,'0')}.jpg بجانب index.html`));
+  function point(e){const r=canvas.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+  canvas.addEventListener('pointerdown',e=>{e.preventDefault();canvas.setPointerCapture(e.pointerId);snapshot();drawing=true;last=point(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.strokeStyle=tool==='eraser'?'rgba(0,0,0,1)':color;ctx.lineWidth=tool==='eraser'?size*4:size;ctx.globalCompositeOperation=tool==='eraser'?'destination-out':'source-over';ctx.lineTo(last.x+.01,last.y+.01);ctx.stroke()});
+  canvas.addEventListener('pointermove',e=>{if(!drawing)return;e.preventDefault();const p=point(e);ctx.beginPath();ctx.moveTo(last.x,last.y);ctx.lineTo(p.x,p.y);ctx.stroke();last=p});
+  const stop=()=>{if(!drawing)return;drawing=false;last=null;ctx.globalCompositeOperation='source-over'};
+  canvas.addEventListener('pointerup',stop);canvas.addEventListener('pointercancel',stop);canvas.addEventListener('lostpointercapture',stop);
+  $('prev').onclick=()=>load(page-1);$('next').onclick=()=>load(page+1);
+  $('tool').onchange=e=>tool=e.target.value;$('color').oninput=e=>color=e.target.value;
+  $('size').oninput=e=>{size=+e.target.value;$('sizeVal').textContent=size};
+  $('undo').onclick=()=>{if(!undoStack.length)return;redoStack.push(canvas.toDataURL());restore(undoStack.pop())};
+  $('redo').onclick=()=>{if(!redoStack.length)return;undoStack.push(canvas.toDataURL());restore(redoStack.pop())};
+  $('clear').onclick=()=>{snapshot();ctx.clearRect(0,0,canvas.width,canvas.height);toast('تم مسح الكتابة من الصفحة')};
+  $('save').onclick=()=>{
+    if(!img.complete||!img.naturalWidth){toast('انتظر تحميل صفحة الكراسة أولاً');return}
+    const out=document.createElement('canvas'),scale=2;out.width=img.naturalWidth*scale;out.height=img.naturalHeight*scale;
+    const c=out.getContext('2d');c.drawImage(img,0,0,out.width,out.height);
+    c.drawImage(canvas,0,0,canvas.width,canvas.height,0,0,out.width,out.height);
+    const a=document.createElement('a');a.download=`سلم-الحروف-صفحة-${page}-تدريبي.png`;a.href=out.toDataURL('image/png');a.click();toast('تم تجهيز صورة التدريب للحفظ')
+  };
+  $('fullscreen').onclick=()=>{if(!document.fullscreenElement)sheet.requestFullscreen?.();else document.exitFullscreen?.()};
+  window.addEventListener('resize',()=>{const data=canvas.toDataURL();fit();restore(data)});
+  img.addEventListener('load',fit);
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js').catch(err=>console.warn('Service worker:',err))}
+  load(1);
 })();
-</script></body></html>
+</script>
+</body>
+</html>
